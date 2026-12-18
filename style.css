@@ -51,6 +51,40 @@ nav img {
     cursor: pointer;
 
 }
+.faixa {
+        background-color: var(--rosa-noite);
+        color: var(--dourado);
+        overflow: hidden;
+        padding: 10px 0; 
+        font-size: 14px;
+    }
+.faixa-trilho {
+        display: flex;
+        width: max-content;
+        animation: letreiro 45s linear infinite;
+        
+    }
+.faixa-trilho span {
+        padding-right: 24px; 
+        white-space: nowrap; 
+    }
+@keyframes letreiro {
+        from {
+            transform: translatex(0);
+        }
+        to {
+            transform: translatex(-50%);
+        }
+        
+    }
+.faixa:hover .faixa-trilho {
+        animation-play-state: paused;
+    }
+@media (prefers-reduced-motion: reduce) {
+        .faixa-trilho {
+            animation: none;
+        }
+    }
 @media (max-width: 768px) {
     nav ul {
     display: none;
@@ -71,3 +105,5 @@ nav img {
 
     }
     }
+    
+   
