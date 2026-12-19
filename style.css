@@ -138,7 +138,17 @@ nav img {
         .faixa-trilho {
             animation: none;
         }
+        
+        .topo-video{
+            display: none;
+        }
+
+        .topo{
+            background: linear-gradient(rgba(30, 19, 23, 0.55), rgba(30, 19, 23, 0.55)), url('video/topo-poster.jpg') center / cover;
+            background-color: #1e1317;
+        }
     }
+    
 
 @media (max-width: 768px) {
     nav ul {
@@ -148,9 +158,11 @@ nav img {
     .menu-botao {
         display: block;
     }
+
     nav {
         flex-wrap: wrap;
     }
+
     nav ul.aberto {
         display: flex;
         flex-direction: column;
@@ -159,6 +171,13 @@ nav img {
         padding-top: 16px;
 
     }
+
+    .topo {
+        padding: 0 24px;
+    }
+
+    .topo h1 {
+        font-size: 40px;
     }
     
-   
+}
