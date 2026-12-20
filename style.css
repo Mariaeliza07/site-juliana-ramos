@@ -141,18 +141,42 @@ nav img {
     gap: 16px;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    
-    
 }
 
 .galeria-grade img {
     width: 100%;
     transition: transform 0.3s ease;
-   
 }
 
 .galeria-grade img:hover{
     transform: scale(1.04);
+}
+
+.galeria-filtros {
+    flex-wrap: wrap;
+    margin-bottom: 32px;
+    display: flex;
+    gap: 12px;
+}
+
+.filtro {
+    background: none;
+    border-radius: 20px;
+    border: 2px solid var(--rosa-noite);
+    font-family: inherit;
+    font-size: 18px;
+    color: var(--rosa-noite);
+    padding: 8px 20px;
+    cursor: pointer;
+}
+
+.filtro.ativo {
+    background-color: var(--rosa-noite);
+    color: var(--areia);
+}
+
+.escondido {
+    display: none;
 }
 
 @keyframes letreiro {
