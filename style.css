@@ -141,10 +141,18 @@ nav img {
     gap: 16px;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
+    
+    
 }
 
 .galeria-grade img {
     width: 100%;
+    transition: transform 0.3s ease;
+   
+}
+
+.galeria-grade img:hover{
+    transform: scale(1.04);
 }
 
 @keyframes letreiro {
