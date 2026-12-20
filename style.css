@@ -22,6 +22,13 @@ h1 {
     color: var(--rosa-noite);
 }
 
+h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    color: var(--rosa-noite);
+    font-size: 40px;
+}
+
 nav {
     display: flex;
     justify-content: space-between;
@@ -126,6 +133,20 @@ nav img {
     transform: translateY(-2px);
 }
 
+.galeria {
+    padding: 80px 48px;
+}
+
+.galeria-grade {
+    gap: 16px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.galeria-grade img {
+    width: 100%;
+}
+
 @keyframes letreiro {
         from {
             transform: translatex(0);
@@ -148,6 +169,7 @@ nav img {
             background: linear-gradient(rgba(30, 19, 23, 0.55), rgba(30, 19, 23, 0.55)), url('video/topo-poster.jpg') center / cover;
             background-color: #1e1317;
         }
+      
     }
     
 
@@ -180,5 +202,13 @@ nav img {
     .topo h1 {
         font-size: 40px;
     }
+
+    .galeria {
+        padding: 80px 24px;
+    }
     
+    .galeria-grade {
+    grid-template-columns: repeat(2, 1fr);
+    }
+
 }
